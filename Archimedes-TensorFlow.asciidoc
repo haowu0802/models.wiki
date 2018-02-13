@@ -15,3 +15,12 @@ tub, vat (score = 0.08936)
 altar (score = 0.03494)
 bathtub, bathing tub, bath, tub (score = 0.02874)
 ```
+
+sculpture.png
+```
+pickelhaube (score = 0.32338)
+book jacket, dust cover, dust jacket, dust wrapper (score = 0.17883)
+military uniform (score = 0.01921)
+bulletproof vest (score = 0.01071)
+mask (score = 0.01059)
+```
