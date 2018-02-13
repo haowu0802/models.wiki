@@ -24,3 +24,12 @@ military uniform (score = 0.01921)
 bulletproof vest (score = 0.01071)
 mask (score = 0.01059)
 ```
+
+painting.jpg
+```
+neck brace (score = 0.16558)
+wig (score = 0.07902)
+mask (score = 0.02045)
+microphone, mike (score = 0.01638)
+book jacket, dust cover, dust jacket, dust wrapper (score = 0.01423)
+```
