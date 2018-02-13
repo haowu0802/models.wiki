@@ -9,7 +9,7 @@ With `TensorFlow` (model version `official`) `Inception-v3` model, raw images ar
 
 To achieve better results, the following approaches may be investigated:
 * pre-process the raw image to emphasize the category (characteristic) of that the image represents.
-* train the model with scrapped images (raw and/or pre-processed) from the web according to keywords as category/characteristic, see: [image_retraining](https://www.tensorflow.org/tutorials/image_retraining)
+* train the model with scrapped images (raw and/or pre-processed) from the web according to keywords as category/characteristic, see: [TensorFlow - Image Retraining](https://www.tensorflow.org/tutorials/image_retraining)
 * try model version `research` of TensorFlow, see: [TensorFlow - Research Model](https://github.com/tensorflow/models/tree/master/research)
 ---
 [[https://github.com/haowu0802/models/blob/poc/sample_img/draw_name.jpg|alt=draw_name.jpg]]
