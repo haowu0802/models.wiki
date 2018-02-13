@@ -7,7 +7,7 @@ jigsaw puzzle (score = 0.02087)
 packet (score = 0.01366)
 face powder (score = 0.00835)
 ```
-
+---
 [[https://github.com/haowu0802/models/blob/poc/sample_img/bath.jpg|alt=bath.jpg]]
 bath.jpg
 ```
@@ -17,7 +17,7 @@ tub, vat (score = 0.08936)
 altar (score = 0.03494)
 bathtub, bathing tub, bath, tub (score = 0.02874)
 ```
-
+---
 [[https://github.com/haowu0802/models/blob/poc/sample_img/sculpture.png|alt=sculpture.png]]
 sculpture.png
 ```
@@ -27,7 +27,7 @@ military uniform (score = 0.01921)
 bulletproof vest (score = 0.01071)
 mask (score = 0.01059)
 ```
-
+---
 [[https://github.com/haowu0802/models/blob/poc/sample_img/painting.jpg|alt=painting.jpg]]
 painting.jpg
 ```
@@ -37,7 +37,7 @@ mask (score = 0.02045)
 microphone, mike (score = 0.01638)
 book jacket, dust cover, dust jacket, dust wrapper (score = 0.01423)
 ```
-
+---
 [[https://github.com/haowu0802/models/blob/poc/sample_img/paiting_text.jpg|alt=paiting_text.jpg]]
 paiting_text.jpg
 ```
