@@ -33,3 +33,12 @@ mask (score = 0.02045)
 microphone, mike (score = 0.01638)
 book jacket, dust cover, dust jacket, dust wrapper (score = 0.01423)
 ```
+
+paiting_text.jpg
+```
+web site, website, internet site, site (score = 0.55574)
+book jacket, dust cover, dust jacket, dust wrapper (score = 0.09040)
+comic book (score = 0.08423)
+panpipe, pandean pipe, syrinx (score = 0.00978)
+sax, saxophone (score = 0.00894)
+```
