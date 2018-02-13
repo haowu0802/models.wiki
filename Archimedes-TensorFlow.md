@@ -1,6 +1,6 @@
 This PoC intends to recognize a historical figure from a set of images.
 
-* The historical figure (Archimedes is widely searched and has plenty of stock images across the web)
+* The historical figure - Archimedes is widely searched and has plenty of stock images across the web.
 
 * The sample images are images that in different ways, contain the historical figure to be recognized.
 ---
