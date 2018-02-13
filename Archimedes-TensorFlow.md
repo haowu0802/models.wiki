@@ -5,7 +5,7 @@ This PoC intends to recognize a historical figure from a set of images.
 * The sample images are images that in different ways, contain the historical figure to be recognized.
 ---
 
-With `TensorFlow` (model version `official`) `Inception-v3` model, raw images are recognized mostly toward the object it contains, failing to recognized the historical figure as intended.
+With `TensorFlow` (model version `official`) `Inception-v3` model, raw images are recognized mostly toward the object they contain, failing to recognized the historical figure as intended.
 
 To achieve better results, the following approaches may be investigated:
 * pre-process the raw image to emphasize the category (characteristic) of that the image represents. see: [Preprocessing Technique for Face Recognition Applications under Varying Illumination Conditions](https://globaljournals.org/GJCST_Volume12/2-Preprocessing-Technique-for-Face-Recognition.pdf)
