@@ -1,7 +1,9 @@
 draw_name.jpg
 
-```book jacket, dust cover, dust jacket, dust wrapper (score = 0.73382)
+```
+book jacket, dust cover, dust jacket, dust wrapper (score = 0.73382)
 comic book (score = 0.04741)
 jigsaw puzzle (score = 0.02087)
 packet (score = 0.01366)
-face powder (score = 0.00835)```
+face powder (score = 0.00835)
+```
