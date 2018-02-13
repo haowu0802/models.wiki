@@ -1,4 +1,11 @@
-With TensorFlow (version official) Inception-v3 model, raw images are recognized mostly toward the object it contains.
+This PoC intends to recognize a historical figure from a set of images.
+
+The historical figure (Archimedes is widely searched and has plenty of stock images across the web)
+
+The sample images are images that in different ways, contain the historical figure to be recognized.
+
+
+With TensorFlow (version official) Inception-v3 model, raw images are recognized mostly toward the object it contains, failing to recognized the historical figure as intended.
 
 To achieve better results, the following approaches may be investigated:
 * pre-process the raw image to emphasize the category (characteristic) of that the image represents.
