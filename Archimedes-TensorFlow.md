@@ -1,3 +1,10 @@
+With TensorFlow (version official) Inception-v3 model, raw images are recognized mostly toward the object it contains.
+
+To achieve better results, the following approaches may be investigated:
+* pre-process the raw image to emphasize the category (characteristic) of that the image represents.
+* train the model with scrapped images (raw and/or pre-processed) from the web according to keywords as category/characteristic
+* try version 'research' of TensorFlow
+
 [[https://github.com/haowu0802/models/blob/poc/sample_img/draw_name.jpg|alt=draw_name.jpg]]
 draw_name.jpg
 ```
