@@ -7,6 +7,7 @@ packet (score = 0.01366)
 face powder (score = 0.00835)
 ```
 
+[[https://github.com/haowu0802/models/blob/poc/sample_img/bath.jpg|alt=bath.jpg]]
 bath.jpg
 ```
 fountain (score = 0.19444)
