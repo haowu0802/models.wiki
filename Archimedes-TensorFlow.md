@@ -1,3 +1,4 @@
+[[https://github.com/haowu0802/models/blob/poc/sample_img/draw_name.jpg|alt=draw_name.jpg]]
 draw_name.jpg
 ```
 book jacket, dust cover, dust jacket, dust wrapper (score = 0.73382)
@@ -17,6 +18,7 @@ altar (score = 0.03494)
 bathtub, bathing tub, bath, tub (score = 0.02874)
 ```
 
+[[https://github.com/haowu0802/models/blob/poc/sample_img/sculpture.png|alt=sculpture.png]]
 sculpture.png
 ```
 pickelhaube (score = 0.32338)
@@ -26,6 +28,7 @@ bulletproof vest (score = 0.01071)
 mask (score = 0.01059)
 ```
 
+[[https://github.com/haowu0802/models/blob/poc/sample_img/painting.jpg|alt=painting.jpg]]
 painting.jpg
 ```
 neck brace (score = 0.16558)
@@ -35,6 +38,7 @@ microphone, mike (score = 0.01638)
 book jacket, dust cover, dust jacket, dust wrapper (score = 0.01423)
 ```
 
+[[https://github.com/haowu0802/models/blob/poc/sample_img/paiting_text.jpg|alt=paiting_text.jpg]]
 paiting_text.jpg
 ```
 web site, website, internet site, site (score = 0.55574)
